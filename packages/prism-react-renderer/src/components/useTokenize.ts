@@ -21,7 +21,7 @@ export const useTokenize = ({ prism, code, grammar, language }: Options) => {
     }
 
     prism.hooks.run("before-tokenize", prismConfig)
-    prismConfig.tokens = prism.tokenize(code, grammar)
+    prismConfig.tokens = prism.tokenize(prismConfig.code, prismConfig.grammar)
     prism.hooks.run("after-tokenize", prismConfig)
     return normalizeTokens(prismConfig.tokens)
   }, [
