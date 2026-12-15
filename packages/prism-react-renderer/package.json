@@ -16,7 +16,7 @@
     "build": "tsup",
     "build:watch": "tsup --watch",
     "test": "vitest",
-    "typecheck": "tsc --noEmit",
+    "typecheck": "tsc --noEmit && tsc --project tsconfig.react19.json",
     "lint": "eslint 'src/**/*.{js,jsx,ts,tsx}'",
     "format": "prettier --write 'src/**/*.js'",
     "prepublishOnly": "cp ../../README.md ./README.md"
@@ -40,6 +40,7 @@
     "happy-dom": "^9.7.1",
     "prismjs": "*",
     "react": "*",
+    "react-19-types": "npm:@types/react@19.0.0",
     "react-dom": "*",
     "rollup": "^2.39.0",
     "ts-node": "^10.9.1",

@@ -231,6 +231,9 @@ importers:
       react:
         specifier: '*'
         version: 18.2.0
+      react-19-types:
+        specifier: npm:@types/react@19.0.0
+        version: /@types/react@19.0.0
       react-dom:
         specifier: '*'
         version: 18.2.0(react@18.2.0)
@@ -2599,6 +2602,12 @@ packages:
     dependencies:
       '@types/prop-types': 15.7.5
       '@types/scheduler': 0.16.3
+      csstype: 3.1.2
+    dev: true
+
+  /@types/react@19.0.0:
+    resolution: {integrity: sha512-MY3oPudxvMYyesqs/kW1Bh8y9VqSmf+tzqw3ae8a9DZW68pUe3zAdHeI1jc6iAysuRdACnVknHP8AhwD4/dxtg==}
+    dependencies:
       csstype: 3.1.2
     dev: true
 

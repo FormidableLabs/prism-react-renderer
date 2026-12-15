@@ -1,0 +1,13 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "baseUrl": ".",
+    "jsx": "preserve",
+    "noEmit": true,
+    "paths": {
+      "react": ["./node_modules/react-19-types"]
+    },
+    "types": []
+  },
+  "include": ["test/react19-types.ts"]
+}
