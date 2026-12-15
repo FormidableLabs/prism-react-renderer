@@ -1,4 +1,4 @@
-import type { CSSProperties } from "react"
+import type { CSSProperties, ReactElement } from "react"
 import type { Token as PrismToken, Grammar } from "prismjs"
 import Prism from "prismjs"
 
@@ -49,14 +49,14 @@ export type InternalHighlightProps = {
   theme: PrismTheme
   language: Language
   code: string
-  children: (props: RenderProps) => JSX.Element
+  children: (props: RenderProps) => ReactElement
 }
 export type HighlightProps = {
   prism?: PrismLib
   theme?: PrismTheme
   language: Language
   code: string
-  children: (props: RenderProps) => JSX.Element
+  children: (props: RenderProps) => ReactElement
 }
 export type RenderProps = {
   tokens: Token[][]
